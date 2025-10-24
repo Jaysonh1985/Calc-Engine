@@ -1,0 +1,35 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container">
+    <h3>Maintenance</h3>
+    <br />
+    @Html.ActionLink("Factor Maintenance", "Index", new { Area = "Maintenance", controller = "FactorMaintenance" })   
+    <br />
+    <br />
+    @if (ViewBag.Authenticated == true)
+    {
+        @Html.ActionLink("Scheme Maintenance", "Index", new { Area = "Maintenance", controller = "SchemesMaintenance" })
+    }
+    <br />
+    <br />
+    @if (ViewBag.Authenticated == true)
+    {
+        @Html.ActionLink("User Role Maintenance", "Index", new { Area = "Maintenance", controller = "UserRoleMaintenance" })
+    }
+    <br />
+    <br />
+    @if (ViewBag.Authenticated == true)
+    {
+        @Html.ActionLink("User Sessions Maintenance", "Index", new { Area = "Maintenance", controller = "UserSessions" })
+    }
+    <br />
+    <br />
+    @if (ViewBag.Authenticated == true)
+    {
+        @Html.ActionLink("Calculation Configuration Maintenance", "Index", new { Area = "Maintenance", controller = "CalcConfigurationsMaintenance" })
+    }
+
+</div>
